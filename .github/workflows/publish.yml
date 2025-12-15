@@ -15,7 +15,7 @@ jobs:
         server: ${{ secrets.HOSTNAME }}
         username: ${{ secrets.USERNAME }}
         password: ${{ secrets.PASSWORD }}
-        port: ${{ sercrets.PORT }}
-        protocol: ${{ sercrets.PROTOCOL }}
+        port: ${{ secrets.PORT }}
+        protocol: ${{ secrets.PROTOCOL }}
         exclude: |
           .git*/**
